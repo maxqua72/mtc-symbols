@@ -1,0 +1,30 @@
+{
+  "stroke": 1.7,
+  "symbols": [
+    {"id":"wwinning","nag":18,"also":[20],"width":22,"d":"M1.5 8h8M5.5 4v8M13 8h7.5","name":{"en":"White is winning","it":"Il Bianco sta vincendo"}},
+    {"id":"wbetter","nag":16,"also":[],"width":16,"d":"M8 1.5v8M4 5.5h8M4 13.5h8","name":{"en":"White is better","it":"Il Bianco sta meglio"}},
+    {"id":"wsbetter","nag":14,"also":[],"width":16,"d":"M8 1v6.5M4.75 4.25h6.5M3.5 10.75h9M3.5 14.25h9","name":{"en":"White is slightly better","it":"Il Bianco sta leggermente meglio"}},
+    {"id":"equal","nag":10,"also":[11,12],"width":16,"d":"M3 5.75h10M3 10.25h10","name":{"en":"Equal position","it":"Posizione pari"}},
+    {"id":"unclear","nag":13,"also":[],"width":16,"d":"M8 8C6.4 5.6 5.3 4.8 4 4.8a3.2 3.2 0 0 0 0 6.4c1.3 0 2.4-.8 4-3.2s2.7-3.2 4-3.2a3.2 3.2 0 0 1 0 6.4c-1.3 0-2.4-.8-4-3.2z","name":{"en":"Unclear position","it":"Posizione poco chiara"}},
+    {"id":"bsbetter","nag":15,"also":[],"width":16,"d":"M3.5 1.75h9M3.5 5.25h9M8 8.5V15M4.75 11.75h6.5","name":{"en":"Black is slightly better","it":"Il Nero sta leggermente meglio"}},
+    {"id":"bbetter","nag":17,"also":[],"width":16,"d":"M4 2.5h8M8 6.5v8M4 10.5h8","name":{"en":"Black is better","it":"Il Nero sta meglio"}},
+    {"id":"bwinning","nag":19,"also":[21],"width":22,"d":"M1.5 8H9M12.5 8h8M16.5 4v8","name":{"en":"Black is winning","it":"Il Nero sta vincendo"}},
+    {"id":"onlymove","nag":7,"also":[8],"width":16,"d":"M3 3h10v10H3z","name":{"en":"Only move","it":"Unica mossa"}},
+    {"id":"zugzwang","nag":22,"also":[23],"width":16,"d":"M14 8A6 6 0 1 1 2 8a6 6 0 0 1 12 0zM8.6 8a.6.6 0 1 1-1.2 0 .6.6 0 0 1 1.2 0z","name":{"en":"Zugzwang","it":"Zugzwang"}},
+    {"id":"development","nag":32,"also":[30,31,33,34,35],"width":19,"d":"M5 14V2.5M2 5.5l3-3 3 3M14 14V2.5M11 5.5l3-3 3 3","name":{"en":"Development advantage","it":"Vantaggio di sviluppo"}},
+    {"id":"initiative","nag":36,"also":[37,38,39],"width":16,"d":"M8 14V2.5M4 6.5l4-4 4 4","name":{"en":"Initiative","it":"Iniziativa"}},
+    {"id":"attack","nag":40,"also":[41],"width":16,"d":"M2 8h12M10 4l4 4-4 4","name":{"en":"Attack","it":"Attacco"}},
+    {"id":"counterattack","nag":132,"also":[130,131,133,134,135],"width":16,"d":"M14 5H2.5M5.25 2.25 2.5 5l2.75 2.75M2 11h11.5M10.75 8.25 13.5 11l-2.75 2.75","name":{"en":"Counterplay","it":"Controgioco"}},
+    {"id":"compensation","nag":44,"also":[45,46,47],"width":16,"d":"M2.5 2h11M2.5 5.5h11M8 11.5C6.4 9.2 5.3 8.5 4.2 8.5a3 3 0 0 0 0 6c1.1 0 2.2-.7 3.8-3s2.7-3 3.8-3a3 3 0 0 1 0 6c-1.1 0-2.2-.7-3.8-3z","name":{"en":"Compensation for the material","it":"Compenso per il materiale"}},
+    {"id":"space","nag":26,"also":[24,25,27,28,29,238],"width":16,"d":"M13.5 8a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z","name":{"en":"Space advantage","it":"Vantaggio di spazio"}},
+    {"id":"file","nag":239,"also":[149],"width":16,"d":"M4 6h8M4 10h8M5.5 3 1.5 8l4 5M10.5 3l4 5-4 5","name":{"en":"File","it":"Colonna"}},
+    {"id":"diagonal","nag":240,"also":[150],"width":16,"d":"M2.5 10.5 8.5 4.5M5.5 13.5l6-6M6 2.5h7.5V10","name":{"en":"Diagonal","it":"Diagonale"}},
+    {"id":"centre","nag":241,"also":[48,49,50,51,52,53],"width":16,"d":"M2.5 2.5h11v11h-11zM8 2.5v11M2.5 8h11","name":{"en":"Center","it":"Centro"}},
+    {"id":"kingside","nag":242,"also":[54,55,56,57,58,59],"width":16,"d":"M3.5 2.5 7.5 8l-4 5.5M8.5 2.5l4 5.5-4 5.5","name":{"en":"Kingside","it":"Ala di re"}},
+    {"id":"queenside","nag":243,"also":[60,61,62,63,64,65],"width":16,"d":"M12.5 2.5 8.5 8l4 5.5M7.5 2.5l-4 5.5 4 5.5","name":{"en":"Queenside","it":"Ala di donna"}},
+    {"id":"bishoppair","nag":246,"also":[151,152],"width":16,"d":"M1.5 6H10v8.5H1.5zM6 6V1.5h8.5V10H10","name":{"en":"Bishop pair","it":"Coppia degli alfieri"}},
+    {"id":"novelty","nag":146,"also":[],"width":16,"d":"M4 13.5v-11l8 11v-11","name":{"en":"Novelty","it":"Novità teorica"}},
+    {"id":"withidea","nag":140,"also":[],"width":16,"d":"M8 2.5 14 13.5H2z","name":{"en":"With the idea","it":"Con l’idea"}},
+    {"id":"againstidea","nag":141,"also":[],"width":16,"d":"M8 13.5 2 2.5h12z","name":{"en":"Directed against","it":"Contro l’idea"}}
+  ]
+}
